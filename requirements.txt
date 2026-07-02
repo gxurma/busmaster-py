@@ -1,0 +1,5 @@
+# Runtime dependencies for BUSMASTER-Py (target: Python 3.14)
+PyQt5>=5.15
+cantools>=39
+# Optional: BLF log read/write
+# python-can>=4.2
